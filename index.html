@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZbQcz08QEO+A7Jd95IZ11Of+tNFmF+30H5TGtELMtok='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OWL</title>
+<meta name="claude:search" content="OWL: بوابة عربية بتصميم غامق لمواقع وأدوات مجانية في التعليم والبرمجة والتصميم والمكتب والكتب. فيها بحث وأقسام ومفضلة.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* header + search, section chips, card grid */
+:root{--bg:#0e1a1c;--card:#162629;--fg:#e4f1ef;--mute:#98b2b4;--acc:#4cc7bd;--line:#2a4246;--on:#06201e;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:Cairo,Tahoma,sans-serif;font-size:15px}
+main{max-width:960px;margin:auto;padding-block:24px;padding-inline:16px}
+h1{font-size:2rem;font-weight:800;margin:0}p{margin:4px 0;color:var(--mute)}
+input{box-sizing:border-box;width:100%;margin:16px 0 12px;padding:12px 16px;font:inherit;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:12px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 14px}
+button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h2{font-size:1.2rem;margin:20px 0 0}
+#p{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+#p button{border-radius:12px;padding:10px 12px;text-align:right}
+#p button[aria-pressed="true"] small{color:var(--on)}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:20px}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;gap:8px;align-items:flex-start}
+article div{flex:1;min-width:0}a{color:var(--acc);font-weight:800;text-decoration:none;font-size:1.05rem}
+small{display:block;color:var(--mute)}.s{padding:0 10px;font-size:1.2rem}
+#owl{cursor:pointer;border:0;background:none;padding:0;border-radius:16px;line-height:0}
+#owl .eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+#owl .pu{animation:look 7s ease-in-out infinite}
+#owl svg{animation:tilt 9s ease-in-out infinite}
+#owl.wink .r{animation:wink .7s}
+#owl.wink svg{animation:hop .7s}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes look{0%,20%,100%{transform:translateX(0)}30%,45%{transform:translateX(-9px)}60%,75%{transform:translateX(9px)}85%{transform:translateX(0)}}
+@keyframes tilt{0%,70%,100%{transform:rotate(0)}76%,86%{transform:rotate(-9deg)}}
+@keyframes wink{30%,70%{transform:scaleY(.08)}}
+@keyframes hop{40%{transform:translateY(-8px) rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){#owl *{animation:none!important}}
+#af button{margin-bottom:8px}#al{padding:0;list-style:none}#al li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%20width%3D%22512%22%20height%3D%22512%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%2244%22%20fill%3D%22%23162629%22/%3E%0A%3Cpath%20d%3D%22M40%2038%20L78%2058%20Q100%2048%20122%2058%20L160%2038%20L156%20112%20Q154%20160%20100%20178%20Q46%20160%2044%20112%20Z%22%20fill%3D%22%234cc7bd%22/%3E%0A%3Ccircle%20cx%3D%2274%22%20cy%3D%2296%22%20r%3D%2229%22%20fill%3D%22%23e4f1ef%22/%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%2296%22%20r%3D%2229%22%20fill%3D%22%23e4f1ef%22/%3E%0A%3Ccircle%20cx%3D%2276%22%20cy%3D%2297%22%20r%3D%2213%22%20fill%3D%22%2306201e%22/%3E%3Ccircle%20cx%3D%22124%22%20cy%3D%2297%22%20r%3D%2213%22%20fill%3D%22%2306201e%22/%3E%0A%3Ccircle%20cx%3D%2281%22%20cy%3D%2292%22%20r%3D%224%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22129%22%20cy%3D%2292%22%20r%3D%224%22%20fill%3D%22%23fff%22/%3E%0A%3Cpath%20d%3D%22M100%20112%20L112%20128%20L100%20146%20L88%20128%20Z%22%20fill%3D%22%23f2b54a%22/%3E%3C/svg%3E">
+</head>
+<body style="margin:0">
+<main dir="rtl" lang="ar">
+<div dir="ltr" style="display:flex;justify-content:flex-end;align-items:center;gap:12px"><button id="owl" type="button" aria-label="البومة تغمز"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="56" height="56" aria-hidden="true"><rect width="200" height="200" rx="44" fill="#162629"/>
+<path d="M40 38 L78 58 Q100 48 122 58 L160 38 L156 112 Q154 160 100 178 Q46 160 44 112 Z" fill="#4cc7bd"/>
+<g class="eye l"><circle cx="74" cy="96" r="29" fill="#e4f1ef"/><g class="pu"><circle cx="76" cy="97" r="13" fill="#06201e"/><circle cx="81" cy="92" r="4" fill="#fff"/></g></g><g class="eye r"><circle cx="126" cy="96" r="29" fill="#e4f1ef"/><g class="pu"><circle cx="124" cy="97" r="13" fill="#06201e"/><circle cx="129" cy="92" r="4" fill="#fff"/></g></g><path d="M100 112 L112 128 L100 146 L88 128 Z" fill="#f2b54a"/></svg></button><h1>OWL</h1></div><p>مواقع وأدوات مجانية في مكان واحد. منصات المدرسين ممكن تكون باشتراك. اضغط النجمة عشان تحفظ الموقع في المفضلة.</p>
+<h2>باقات تساعدك تختار</h2>
+<button id="h" aria-controls="box" aria-expanded="true">إخفاء الباقات</button>
+<div id="box"><p>إنت عايز تعمل إيه؟ اختار باقة وهتظهر لك المواقع المناسبة.</p>
+<div id="p"></div>
+</div>
+<h2>مساعد الاختيار</h2><p>اكتب إنت عايز تعمل إيه، وأنا أرشحلك المناسب.</p>
+<form id="af"><input id="aq" placeholder="مثلًا: عايز أصمم لوجو" aria-label="إنت عايز تعمل إيه" required maxlength="300">
+<button id="ago">رشّحلي</button></form>
+<p id="am" role="status"></p><ul id="al"></ul>
+<input id="q" type="search" placeholder="ابحث: ترجمة، PDF، برمجة..." aria-label="بحث">
+<nav id="t"></nav>
+<div id="g"></div><p id="e" hidden></p>
+<footer dir="ltr" style="text-align:center;margin-top:32px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute)">powered by zyad abdu ismail</footer>
+</main>
+<script>
+const B=[{"c": "تعليم", "n": "أكاديمية خان", "u": "https://ar.khanacademy.org", "d": "دروس رياضيات وعلوم بالعربي"}, {"c": "تعليم", "n": "إدراك", "u": "https://www.edraak.org", "d": "دورات عربية أونلاين"}, {"c": "تعليم", "n": "بنك المعرفة المصري", "u": "https://www.ekb.eg", "d": "مصادر علمية للمصريين"}, {"c": "تعليم", "n": "ويكيبيديا", "u": "https://ar.wikipedia.org", "d": "موسوعة حرة"}, {"c": "تعليم", "n": "جيوجبرا", "u": "https://www.geogebra.org", "d": "رسم هندسي ورياضي"}, {"c": "برمجة", "n": "freeCodeCamp", "u": "https://www.freecodecamp.org", "d": "تعلم البرمجة بالتطبيق"}, {"c": "برمجة", "n": "CS50", "u": "https://cs50.harvard.edu/x", "d": "مقدمة علوم الحاسب من هارفارد"}, {"c": "برمجة", "n": "Scratch", "u": "https://scratch.mit.edu", "d": "برمجة للأطفال"}, {"c": "برمجة", "n": "Code.org", "u": "https://code.org", "d": "أساسيات البرمجة"}, {"c": "تصميم ومونتاج", "n": "GIMP", "u": "https://www.gimp.org", "d": "تعديل الصور (برنامج)"}, {"c": "تصميم ومونتاج", "n": "Inkscape", "u": "https://inkscape.org", "d": "رسم فيكتور ولوجوهات"}, {"c": "تصميم ومونتاج", "n": "Krita", "u": "https://krita.org", "d": "رسم رقمي"}, {"c": "تصميم ومونتاج", "n": "Blender", "u": "https://www.blender.org", "d": "ثلاثي الأبعاد ومونتاج"}, {"c": "تصميم ومونتاج", "n": "Audacity", "u": "https://www.audacityteam.org", "d": "تعديل الصوت"}, {"c": "تصميم ومونتاج", "n": "Google Fonts", "u": "https://fonts.google.com", "d": "خطوط عربية وإنجليزية"}, {"c": "تصميم ومونتاج", "n": "Openverse", "u": "https://openverse.org", "d": "صور وأصوات برخص مفتوحة"}, {"c": "شغل ومكتب", "n": "LibreOffice", "u": "https://ar.libreoffice.org", "d": "بديل مجاني لبرامج الأوفيس"}, {"c": "شغل ومكتب", "n": "PDF24", "u": "https://tools.pdf24.org", "d": "دمج وتحويل وضغط PDF"}, {"c": "شغل ومكتب", "n": "draw.io", "u": "https://app.diagrams.net", "d": "رسم المخططات"}, {"c": "شغل ومكتب", "n": "Europass", "u": "https://europass.europa.eu", "d": "عمل سيرة ذاتية"}, {"c": "أدوات", "n": "ترجمة جوجل", "u": "https://translate.google.com", "d": "ترجمة النصوص"}, {"c": "أدوات", "n": "Squoosh", "u": "https://squoosh.app", "d": "ضغط الصور"}, {"c": "أدوات", "n": "PairDrop", "u": "https://pairdrop.net", "d": "نقل ملفات بين الأجهزة"}, {"c": "أدوات", "n": "7-Zip", "u": "https://www.7-zip.org", "d": "فك وضغط الملفات"}, {"c": "أدوات", "n": "VLC", "u": "https://www.videolan.org", "d": "تشغيل أي فيديو"}, {"c": "أدوات", "n": "KeePass", "u": "https://keepass.info", "d": "حفظ كلمات السر"}, {"c": "أدوات", "n": "Firefox", "u": "https://www.mozilla.org/firefox", "d": "متصفح"}, {"c": "أدوات", "n": "OpenStreetMap", "u": "https://www.openstreetmap.org", "d": "خرائط"}, {"c": "كتب وثقافة", "n": "أرشيف الإنترنت", "u": "https://archive.org", "d": "كتب وفيديوهات ونسخ مواقع"}, {"c": "كتب وثقافة", "n": "مشروع جوتنبرج", "u": "https://www.gutenberg.org", "d": "كتب ملكية عامة"}, {"c": "كتب وثقافة", "n": "LibriVox", "u": "https://librivox.org", "d": "كتب مسموعة"}, {"c": "كتب وثقافة", "n": "Google Arts & Culture", "u": "https://artsandculture.google.com", "d": "جولات في المتاحف"}, {"c": "كتب وثقافة", "n": "NASA", "u": "https://www.nasa.gov", "d": "أخبار وصور الفضاء"}, {"c": "ترفيه", "n": "Lichess", "u": "https://lichess.org", "d": "شطرنج أونلاين"}, {"c": "ثانوية عامة", "n": "المكتبة الرقمية للوزارة", "u": "https://ellibrary.moe.gov.eg", "d": "محتوى تعليمي من وزارة التربية والتعليم"},{"c": "ثانوية عامة", "n": "حصص مصر", "u": "https://www.hesas.eg", "d": "دروس إلكترونية للمنهج المصري"},{"c": "ثانوية عامة", "n": "بوابة المناهج", "u": "https://lms.ekb.eg", "d": "مناهج على بنك المعرفة"},{"c": "ثانوية عامة", "n": "قناة مدرستنا", "u": "https://www.youtube.com/c/EgyptianEducational", "d": "شرح بالفيديو من القناة التعليمية"},{"c": "ثانوية عامة", "n": "موقع وزارة التربية والتعليم", "u": "https://moe.gov.eg", "d": "أخبار ونماذج استرشادية"}, {"c": "ثانوية عامة", "n": "بسطتهالك", "u": "https://bassthalk.com", "d": "منصة ثانوية · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "خالد صقر", "u": "https://khaled-sakr.com", "d": "منصة مدرس · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "عبد الجواد", "u": "https://abdelgawad-ac.com", "d": "رياضيات ثانوي · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "More English - مي مجدي", "u": "https://more-english.net", "d": "إنجليزي · قد تكون مدفوعة"}, {"c": "ثانوية عامة", "n": "انجلشاوي", "u": "https://www.mrenglishawy.com/ar", "d": "إنجليزي · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "حسام موافي", "u": "https://hussammwafy.com", "d": "رياضيات · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "الشربيني أكاديمي", "u": "https://sherbeniacademy.com", "d": "عمر الشربيني · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "جوزيف عادل", "u": "https://drjosephadel.com", "d": "منصة مدرس · قد تكون مدفوعة"}];let S=B,cat="الكل",fav=[];
+const P={
+"طالب ثانوي":["المنهج المصري",["انجلشاوي","حسام موافي","الشربيني أكاديمي","جوزيف عادل","بسطتهالك","خالد صقر","عبد الجواد","More English - مي مجدي","المكتبة الرقمية للوزارة", "حصص مصر", "بوابة المناهج", "قناة مدرستنا", "موقع وزارة التربية والتعليم", "بنك المعرفة المصري"]],
+"الطالب":["مذاكرة وبحث",["أكاديمية خان","بنك المعرفة المصري","ويكيبيديا","جيوجبرا","إدراك","PDF24"]],
+"المبرمج المبتدئ":["تتعلم من الصفر",["CS50","freeCodeCamp","Code.org","Scratch"]],
+"المصمم":["صور ولوجو وفيديو",["GIMP","Inkscape","Krita","Blender","Audacity","Google Fonts","Openverse"]],
+"الموظف":["ملفات وشغل يومي",["LibreOffice","PDF24","draw.io","ترجمة جوجل","7-Zip"]],
+"الباحث عن شغل":["سيرة ذاتية ومهارات",["Europass","إدراك","LibreOffice","PDF24"]],
+"القارئ":["كتب وثقافة",["مشروع جوتنبرج","LibriVox","أرشيف الإنترنت","Google Arts & Culture","ويكيبيديا"]]
+};
+try{fav=JSON.parse(localStorage.getItem("fav"))||[]}catch(e){}
+const $=i=>document.getElementById(i);
+function el(t,x){const n=document.createElement(t);if(x)n.textContent=x;return n}
+function draw(){
+ $("t").replaceChildren(...["الكل","المفضلة",...new Set(S.map(s=>s.c))].map(c=>{const b=el("button",c);b.setAttribute("aria-pressed",c===cat);b.onclick=()=>{cat=c;draw()};return b}));
+ $("p").replaceChildren(...Object.entries(P).map(([k,[h,l]])=>{const b=el("button",k);b.append(el("small",h+" · "+l.length+" مواقع"));b.setAttribute("aria-pressed",k===cat);b.onclick=()=>{cat=k===cat?"الكل":k;$("q").value="";draw()};return b}));
+ const q=$("q").value.trim().toLowerCase();
+ const list=S.filter(s=>(cat==="الكل"||(P[cat]?P[cat][1].includes(s.n):cat==="المفضلة"?fav.includes(s.u):s.c===cat))&&(s.n+" "+s.d+" "+s.c).toLowerCase().includes(q));
+ $("g").replaceChildren(...list.map(s=>{const c=el("article"),d=el("div"),a=el("a",s.n),on=fav.includes(s.u),b=el("button",on?"★":"☆");
+  if(/^https:\/\//.test(s.u))a.href=s.u;a.target="_blank";a.rel="noopener noreferrer";d.append(a,el("small",s.d));
+  b.className="s";b.setAttribute("aria-label","مفضلة "+s.n);b.setAttribute("aria-pressed",on);
+  b.onclick=()=>{fav=on?fav.filter(u=>u!==s.u):[...fav,s.u];try{localStorage.setItem("fav",JSON.stringify(fav))}catch(e){}draw()};
+  c.append(d,b);
+  return c}));
+ $("e").hidden=list.length>0;$("e").textContent=cat==="المفضلة"&&!q?"لسه مفيش مفضلة. اضغط ☆ جنب أي موقع.":"مفيش نتائج. جرّب كلمة تانية أو اختار «الكل».";
+}
+function show(v){$("box").hidden=!v;$("h").textContent=v?"إخفاء الباقات":"إظهار الباقات";$("h").setAttribute("aria-expanded",v)}
+$("h").onclick=()=>{const v=$("box").hidden;show(v);try{localStorage.setItem("packs",v?"1":"0")}catch(e){}};
+try{show(localStorage.getItem("packs")!=="0")}catch(e){}
+$("q").oninput=draw;draw();
+const owl=document.getElementById("owl");
+owl.onclick=()=>{owl.classList.remove("wink");void owl.offsetWidth;owl.classList.add("wink");setTimeout(()=>owl.classList.remove("wink"),700)};
+const K=[[/ثانوي|منهج|مدرس|معلم|حصص|كورس/,["المكتبة الرقمية للوزارة","حصص مصر","قناة مدرستنا","بوابة المناهج"]],[/صور|لوجو|شعار|تصميم|رسم/,["GIMP","Inkscape","Krita"]],[/فيديو|مونتاج/,["Blender","VLC"]],[/صوت|بودكاست/,["Audacity"]],
+[/برمج|كود|مواقع|تطبيق/,["freeCodeCamp","CS50","Code.org"]],[/طفل|أطفال|اطفال/,["Scratch","Code.org"]],[/pdf|بي دي اف/i,["PDF24"]],
+[/سيرة|cv|وظيف|شغل/i,["Europass","LibreOffice"]],[/ترجم|انجليزي|إنجليزي|لغة/,["ترجمة جوجل"]],[/رياض|هندسة|جبر|مذاكر|دراس/,["أكاديمية خان","جيوجبرا","بنك المعرفة المصري"]],
+[/بحث|معلوم/,["ويكيبيديا","بنك المعرفة المصري"]],[/دورة|دورات|كورس/,["إدراك","أكاديمية خان"]],[/كتاب|كتب|رواي|قراء|اقرا|أقرأ/,["مشروع جوتنبرج","أرشيف الإنترنت","LibriVox"]],
+[/ملف|نقل|ابعت/,["PairDrop","7-Zip"]],[/باسورد|كلمة.*(سر|مرور)/,["KeePass"]],[/خريط|طريق|مكان/,["OpenStreetMap"]],[/وورد|اكسل|إكسل|عرض تقديمي|مكتب/,["LibreOffice"]],[/شطرنج|لعب/,["Lichess"]],[/مخطط|فلو/,["draw.io"]],[/فضاء|فلك/,["NASA"]]];
+let ai=null;(async()=>{ai=await window.claude?.use("sample")})();
+function local(q){const n=K.filter(([r])=>r.test(q)).flatMap(x=>x[1]);return [...new Set(n)].slice(0,4)}
+function result(names,text){const found=names.map(n=>S.find(s=>s.n===n)).filter(Boolean);
+ $("am").textContent=found.length?text:"ملقتش ترشيح مناسب. جرّب توصف طلبك بشكل تاني، مثلًا: ترجمة، صور، برمجة.";
+ $("al").replaceChildren(...found.map(s=>{const li=el("li"),a=el("a",s.n);if(/^https:\/\//.test(s.u))a.href=s.u;a.target="_blank";a.rel="noopener noreferrer";li.append(a,el("small",s.d));return li}))}
+$("af").onsubmit=async e=>{e.preventDefault();const q=$("aq").value.trim();if(!q)return;
+ if(ai){$("ago").disabled=true;$("am").textContent="بفكر...";$("al").replaceChildren();
+  try{const r=await ai.json("أنت مساعد في موقع OWL. رشّح حتى 4 مواقع من القائمة فقط تناسب طلب المستخدم. أعد JSON فقط بالشكل {\"reply\":\"جملة قصيرة بالعامية المصرية\",\"names\":[\"الاسم كما في القائمة\"]}. لو لا يوجد مناسب أعد names فارغة.\nالقائمة:\n"+S.map(s=>s.n+" - "+s.d).join("\n")+"\nطلب المستخدم: "+q);
+   result(Array.isArray(r?.names)?r.names:[],String(r?.reply||"دي ترشيحاتي:"));return}
+  catch(x){}finally{$("ago").disabled=false}}
+ result(local(q),"دي ترشيحاتي:")};
+try{localStorage.removeItem("used")}catch(e){}
+</script>
+</body>
+</html>
